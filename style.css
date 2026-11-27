@@ -12,3 +12,9 @@ p {
     font-family: Arial, sans-serif;
     font-weight: 600;
 }
+.highlight {
+    background-color: #450000;
+    color: #FFFFFF;
+    padding: 10px;
+    font-weight: bold;
+}
