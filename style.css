@@ -2,6 +2,8 @@
 body {
     background-color: #700000;
     color: #FFFFFF;
+    margin: 20px;
+    padding: 20px;
 }
 h1 {
     font-family: Arial, sans-serif;
