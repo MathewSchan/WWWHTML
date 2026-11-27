@@ -1,2 +1,5 @@
 /* Hlavní styl stránky */
-
+body {
+    background-color: #700000;
+    color: #FFFFFF;
+}
