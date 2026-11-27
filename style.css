@@ -3,3 +3,12 @@ body {
     background-color: #700000;
     color: #FFFFFF;
 }
+h1 {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+}
